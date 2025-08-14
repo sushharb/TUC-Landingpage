@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The UPSC Compass — Direction Matters more than Speed</title>
+<meta name="description" content="The UPSC Compass: Minimal, effective UPSC preparation — Prelims Courses, Mains Modules, and 1:1 Mentorship." />
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          compass: { primary: "#6e4545", dark: "#111111", gray: "#6b7280", light: "#f8f7f6" }
+        }
+      }
+    }
+  }
+</script>
+<style>
+  :root{ --compass-primary:#6e4545; --compass-dark:#111111; --compass-gray:#6b7280; --compass-light:#f8f7f6; }
+  .btn-primary{ background:var(--compass-primary); color:#fff }
+  .btn-primary:hover{ filter:brightness(0.95) }
+  .rings-bg{ background-image: radial-gradient(circle at 10% 10%, rgba(0,0,0,.03) 2px, transparent 2px); background-size:24px 24px }
+  .slanted{ transform:skewX(-4deg) }
+  .shadow-soft{ box-shadow:0 10px 30px rgba(0,0,0,.08) }
+</style>
+</head>
+<body class="bg-white text-gray-900">
+
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-gray-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-3">
+      <!-- Inline logo (lightweight SVG) -->
+      <svg width="40" height="40" viewBox="0 0 80 80" aria-hidden="true">
+        <defs>
+          <radialGradient id="r" cx="50%" cy="50%">
+            <stop offset="0" stop-color="#000" stop-opacity=".06"/>
+            <stop offset="1" stop-color="#000" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="40" cy="40" r="38" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+        <circle cx="40" cy="40" r="28" fill="none" stroke="#eef2f7" stroke-width="1"/>
+        <circle cx="40" cy="40" r="18" fill="none" stroke="#eef2f7" stroke-width="1"/>
+        <!-- compass needle -->
+        <circle cx="40" cy="40" r="9" fill="#fff" stroke="#111111" stroke-width="2"/>
+        <polygon points="40,34 43,46 37,46" fill="#6e4545"/>
+        <circle cx="40" cy="40" r="2.4" fill="#fff" stroke="#6e4545" stroke-width="1"/>
+      </svg>
+      <span class="text-xl font-bold">The UPSC <span class="slanted" style="color:var(--compass-primary)">Compass</span></span>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-6 text-sm">
+      <a href="#prelims" class="hover:underline">Prelims</a>
+      <a href="#mains" class="hover:underline">Mains</a>
+      <a href="#mentorship" class="hover:underline">Mentorship</a>
+
+      <!-- Backend tabs -->
+      <div class="relative group">
+        <button class="hover:underline">Explore ▾</button>
+        <div class="absolute right-0 mt-2 w-64 p-2 bg-white border border-gray-200 rounded-md shadow-xl hidden group-hover:block">
+          <a class="block px-3 py-2 hover:bg-gray-50 rounded" href="https://tucbysourabha.akamai.net.in/new-courses?examId=1">UPSC Courses</a>
+          <a class="block px-3 py-2 hover:bg-gray-50 rounded" href="https://tucbysourabha.akamai.net.in/new-courses?examId=2">MPSC Courses</a>
+          <a class="block px-3 py-2 hover:bg-gray-50 rounded" href="https://tucbysourabha.akamai.net.in/new-courses?examId=4">UPSC PYQ</a>
+          <a class="block px-3 py-2 hover:bg-gray-50 rounded" href="https://tucbysourabha.akamai.net.in/new-courses?examId=3">MPSC PYQ</a>
+          <a class="block px-3 py-2 hover:bg-gray-50 rounded" href="https://tucbysourabha.akamai.net.in/zero-price-courses">Free Courses</a>
+          <a class="block px-3 py-2 hover:bg-gray-50 rounded" href="https://tucbysourabha.akamai.net.in/featured-videos">YouTube videos</a>
+          <a class="block px-3 py-2 hover:bg-gray-50 rounded" href="https://tucbysourabha.akamai.net.in/current-affairs">Current Affairs</a>
+          <a class="block px-3 py-2 hover:bg-gray-50 rounded" href="https://tucbysourabha.akamai.net.in/quiz">Quiz</a>
+          <a class="block px-3 py-2 hover:bg-gray-50 rounded" href="https://tucbysourabha.akamai.net.in/quick-links">Social Links</a>
+        </div>
+      </div>
+
+      <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1" class="px-4 py-2 rounded-md btn-primary">Enroll</a>
+    </nav>
+
+    <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1" class="md:hidden px-4 py-2 rounded-md btn-primary">Enroll</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="rings-bg">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">
+        Direction Matters <span style="color:var(--compass-primary)">more than Speed</span>
+      </h1>
+      <p class="mt-4 text-lg text-gray-600">Prelims • Mains • Mentorship — minimal and focused.</p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1" class="btn-primary px-6 py-3 rounded-md">Explore UPSC Courses</a>
+        <a href="https://tucbysourabha.akamai.net.in/featured-videos" class="px-6 py-3 rounded-md border border-gray-300">YouTube</a>
+        <a href="#callback" class="px-6 py-3 rounded-md border border-gray-300">Get a Call Back</a>
+      </div>
+    </div>
+
+    <!-- Lead form -->
+    <div id="callback" class="bg-white rounded-xl shadow-soft p-6 border border-gray-100">
+      <h2 class="text-xl font-semibold mb-1">Request a Call Back</h2>
+      <p class="text-sm text-gray-600 mb-4">Share your details — we’ll reach out within 24 hrs.</p>
+      <form id="leadForm" class="grid grid-cols-1 gap-4">
+        <input name="name" required placeholder="Full Name" class="w-full rounded-md border border-gray-300 px-3 py-2" />
+        <input name="phone" required type="tel" placeholder="+91…" class="w-full rounded-md border border-gray-300 px-3 py-2" />
+        <input name="email" type="email" placeholder="you@example.com" class="w-full rounded-md border border-gray-300 px-3 py-2" />
+        <select name="interest" class="w-full rounded-md border border-gray-300 px-3 py-2">
+          <option>Prelims</option><option>Mains</option><option>Mentorship</option>
+        </select>
+        <button type="submit" class="btn-primary rounded-md px-5 py-3">Submit</button>
+        <p id="leadStatus" class="text-sm mt-1"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Prelims -->
+<section id="prelims" class="py-14 border-t border-gray-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-end justify-between flex-wrap gap-4">
+      <h2 class="text-2xl font-bold">Prelims Courses</h2>
+      <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1" class="text-sm font-semibold" style="color:var(--compass-primary)">See all UPSC Courses →</a>
+    </div>
+    <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="p-6 border border-gray-200 rounded-lg hover:shadow-soft">
+        <h3 class="font-semibold">GS Rapid Revision</h3>
+        <p class="mt-2 text-sm text-gray-600">Syllabus-first notes & smart MCQs.</p>
+        <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1&utm_course=gs-rapid" class="mt-4 inline-block btn-primary px-4 py-2 rounded-md">Enroll Now</a>
+      </div>
+      <div class="p-6 border border-gray-200 rounded-lg hover:shadow-soft">
+        <h3 class="font-semibold">CSAT Problem Lab</h3>
+        <p class="mt-2 text-sm text-gray-600">Quant & reasoning drills with patterns.</p>
+        <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1&utm_course=csat-lab" class="mt-4 inline-block btn-primary px-4 py-2 rounded-md">Enroll Now</a>
+      </div>
+      <div class="p-6 border border-gray-200 rounded-lg hover:shadow-soft">
+        <h3 class="font-semibold">Current Affairs Capsule</h3>
+        <p class="mt-2 text-sm text-gray-600">Issue-wise briefs, mindmaps, mocks.</p>
+        <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1&utm_course=ca-capsule" class="mt-4 inline-block btn-primary px-4 py-2 rounded-md">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Mains -->
+<section id="mains" class="py-14 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-end justify-between flex-wrap gap-4">
+      <h2 class="text-2xl font-bold">Mains Modules</h2>
+      <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1" class="text-sm font-semibold" style="color:var(--compass-primary)">All Mains-ready modules →</a>
+    </div>
+    <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="p-6 border border-gray-200 rounded-lg bg-white hover:shadow-soft">
+        <h3 class="font-semibold">Answer Writing Dojo</h3>
+        <p class="mt-2 text-sm text-gray-600">Daily targets, exemplar structures, peer review.</p>
+        <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1&utm_course=answer-dojo" class="mt-4 inline-block btn-primary px-4 py-2 rounded-md">Enroll Now</a>
+      </div>
+
+      <!-- THE LAST LAP -->
+      <div class="p-6 border border-gray-200 rounded-lg bg-white hover:shadow-soft">
+        <h3 class="font-semibold">THE LAST LAP</h3>
+        <p class="mt-2 text-sm text-gray-600">Live answer-writing program for the final stretch.</p>
+        <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1&utm_course=the-last-lap" class="mt-4 inline-block btn-primary px-4 py-2 rounded-md">Enroll Now</a>
+        <p class="mt-2 text-xs text-gray-500">Directs to UPSC Courses where this program is listed.</p>
+      </div>
+
+      <div class="p-6 border border-gray-200 rounded-lg bg-white hover:shadow-soft">
+        <h3 class="font-semibold">Essay Blueprints</h3>
+        <p class="mt-2 text-sm text-gray-600">Themes, examples, intros & conclusions that land.</p>
+        <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1&utm_course=essay-blueprints" class="mt-4 inline-block btn-primary px-4 py-2 rounded-md">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Mentorship -->
+<section id="mentorship" class="py-14">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-end justify-between flex-wrap gap-4">
+      <h2 class="text-2xl font-bold">Mentorship</h2>
+      <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1&utm_course=mentorship" class="text-sm font-semibold" style="color:var(--compass-primary)">Book Mentorship →</a>
+    </div>
+    <div class="mt-6 grid md:grid-cols-2 gap-8 items-center">
+      <div class="p-6 border border-gray-200 rounded-lg">
+        <ul class="space-y-3 text-sm text-gray-700 list-disc pl-5">
+          <li>1:1 goal-setting & weekly plan reviews</li>
+          <li>Micro-schedules based on your time & strengths</li>
+          <li>PYQ-first approach and test feedback</li>
+          <li>Stress-lite revision before Prelims & Mains</li>
+        </ul>
+        <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1&utm_course=mentorship" class="inline-block mt-5 btn-primary px-5 py-3 rounded-md">Get Mentored</a>
+      </div>
+      <div class="p-6 border border-gray-200 rounded-lg">
+        <h3 class="font-semibold">Quick Access</h3>
+        <div class="mt-3 grid grid-cols-2 gap-3 text-sm">
+          <a href="https://tucbysourabha.akamai.net.in/current-affairs" class="p-3 bg-gray-50 rounded text-center">Current Affairs</a>
+          <a href="https://tucbysourabha.akamai.net.in/zero-price-courses" class="p-3 bg-gray-50 rounded text-center">Free Courses</a>
+          <a href="https://tucbysourabha.akamai.net.in/quiz" class="p-3 bg-gray-50 rounded text-center">Quiz</a>
+          <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=4" class="p-3 bg-gray-50 rounded text-center">UPSC PYQ</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm">
+    <div class="flex items-center gap-3">
+      <!-- reuse inline svg logo -->
+      <svg width="32" height="32" viewBox="0 0 80 80" aria-hidden="true">
+        <circle cx="40" cy="40" r="9" fill="#fff" stroke="#111111" stroke-width="2"/>
+        <polygon points="40,34 43,46 37,46" fill="#6e4545"/>
+        <circle cx="40" cy="40" r="2.4" fill="#fff" stroke="#6e4545" stroke-width="1"/>
+      </svg>
+      <div>
+        <div class="font-semibold">The UPSC Compass</div>
+        <div class="text-gray-500">Direction Matters more than Speed</div>
+      </div>
+    </div>
+    <div class="mt-4 flex flex-wrap gap-4">
+      <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=1" class="hover:underline">UPSC Courses</a> ·
+      <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=2" class="hover:underline">MPSC Courses</a> ·
+      <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=4" class="hover:underline">UPSC PYQ</a> ·
+      <a href="https://tucbysourabha.akamai.net.in/new-courses?examId=3" class="hover:underline">MPSC PYQ</a> ·
+      <a href="https://tucbysourabha.akamai.net.in/zero-price-courses" class="hover:underline">Free Courses</a> ·
+      <a href="https://tucbysourabha.akamai.net.in/featured-videos" class="hover:underline">YouTube videos</a> ·
+      <a href="https://tucbysourabha.akamai.net.in/current-affairs" class="hover:underline">Current Affairs</a> ·
+      <a href="https://tucbysourabha.akamai.net.in/quiz" class="hover:underline">Quiz</a> ·
+      <a href="https://tucbysourabha.akamai.net.in/quick-links" class="hover:underline">Social Links</a>
+    </div>
+    <p class="mt-5 text-xs text-gray-500">©️ <span id="y"></span> The UPSC Compass.</p>
+  </div>
+</footer>
+
+<script>
+  // Year
+  document.getElementById('y').textContent = new Date().getFullYear();
+
+  // Carry UTM into every backend link
+  const params = new URLSearchParams(window.location.search);
+  const utms = ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','utm_course'];
+  utms.forEach(k => { if (params.get(k)) localStorage.setItem(k, params.get(k)); });
+  document.querySelectorAll('a[href^="https://tucbysourabha.akamai.net.in/"]').forEach(a => {
+    const url = new URL(a.href);
+    utms.forEach(k => { const v = localStorage.getItem(k); if (v && !url.searchParams.get(k)) url.searchParams.set(k, v); });
+    a.href = url.toString();
+  });
+
+  // Callback form -> redirect to UPSC Courses with fields in query (so details are preserved)
+  const form = document.getElementById('leadForm');
+  const statusEl = document.getElementById('leadStatus');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    statusEl.textContent = 'Submitting…';
+    const fd = new FormData(form);
+    const payload = Object.fromEntries(fd.entries());
+    const enrollURL = new URL('https://tucbysourabha.akamai.net.in/new-courses');
+    enrollURL.searchParams.set('examId','1');
+    Object.entries(payload).forEach(([k,v]) => enrollURL.searchParams.set(k, v));
+    utms.forEach(k => { const v = localStorage.getItem(k); if (v) enrollURL.searchParams.set(k, v); });
+    window.location.href = enrollURL.toString();
+  });
+</script>
+</body>
+</html>
